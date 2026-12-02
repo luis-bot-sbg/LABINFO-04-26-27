@@ -1,0 +1,27 @@
+    1  pwd
+    2  ld
+    3  cd
+    4  pwd
+    5  ls -la
+    6  cat README.md
+    7  cd /workspaces/LABINFO-04-26-27
+    8  ls -la
+    9  cat README.md
+   10  printf "Luis Gerardo Brites Becerra\nTU_NMEC\n" > identificacao.txt
+   11  git add identificacao.txt
+   12  git commit -m "Tarefa 1: adiciona o ficheiro de identificação"
+   13  git push origin main
+   14  printf "Luis Gerardo Brites Becerra\n139791\n" > identificacao.txt
+   15  cat identificacao.txt
+   16  git add identificacao.txt
+   17  git commit --amend --no-edit
+   18  git push --force origin main
+   19  mkdir js css
+   20  cd js
+   21  pwd
+   22  echo "//ficheiro de script" > script.js
+   23  touch ../css/style.css
+   24  cd..
+   25  cd ..
+   26  pwd
+   27  history > cmdsTarefa2.txt.
